@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+    <META charset="UTF-8">
+    <META name="Description" content="Приклад глобальних стилів CSS">
+    <META name="Keywords" content="CSS, глобальні стилі, HTML, селектори">
+    <TITLE>Лаба 8 — Глобальні стилі</TITLE>
+
+    <STYLE TYPE="text/css">
+        /* Стиль для всього body */
+        BODY {
+            background-color: #F0F8FF;
+            font-family: Arial, sans-serif;
+            color: #003366;
+            margin: 20px;
+        }
+
+        /* Стиль для всіх заголовків H1 */
+        H1 {
+            color: #8B0000;
+            text-align: center;
+            font-size: 28pt;
+            border-bottom: 3px solid #8B0000;
+            padding-bottom: 10px;
+        }
+
+        /* Стиль для всіх заголовків H2 */
+        H2 {
+            color: #006400;
+            font-size: 20pt;
+            border-left: 5px solid #006400;
+            padding-left: 10px;
+        }
+
+        /* Стиль для всіх параграфів */
+        P {
+            font-size: 14pt;
+            text-align: justify;
+            text-indent: 2%;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* Стиль для контейнерів DIV */
+        DIV {
+            background-color: #FFFFFF;
+            border: 1px solid #B0C4DE;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Стиль для посилань */
+        A {
+            color: #0000CD;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        A:visited {
+            color: #800080;
+        }
+
+        A:hover {
+            color: #FF0000;
+            text-decoration: underline;
+        }
+
+        /* Стиль для підпису */
+        .footer {
+            text-align: right;
+            font-size: 12pt;
+            color: #666;
+            border-top: 1px dashed #999;
+            padding-top: 10px;
+            margin-top: 20px;
+        }
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<H1>Завдання 2. Глобальні стилі CSS</H1>
+
+<DIV>
+    <H2>Про що ця сторінка?</H2>
+    <P>
+        Цей документ демонструє використання глобальних таблиць стилів.
+        Усі стилі задані один раз у контейнері <CODE>&lt;STYLE&gt;</CODE> у розділі
+        <CODE>&lt;HEAD&gt;</CODE>, і вони автоматично застосовуються до всіх
+        елементів на сторінці.
+    </P>
+    <P>
+        Це дозволяє уникнути повторення однакових стилів у кожному тегу. Наприклад,
+        усі параграфи на цій сторінці автоматично отримують однаковий шрифт,
+        розмір, вирівнювання та відступ першого рядка — і для цього не потрібно
+        писати <CODE>style=""</CODE> у кожному <CODE>&lt;P&gt;</CODE>.
+    </P>
+</DIV>
+
+<DIV>
+    <H2>Переваги глобальних стилів</H2>
+    <P>
+        По-перше, це чистота коду: HTML-теги містять лише зміст, а оформлення
+        винесене окремо. По-друге, це зручність редагування: змінивши одне правило
+        в <CODE>&lt;STYLE&gt;</CODE>, можна змінити вигляд усіх елементів одразу.
+        По-третє, це можливість використовувати псевдокласи, як-от
+        <CODE>:hover</CODE> для посилань.
+    </P>
+</DIV>
+
+<DIV>
+    <H2>Приклад посилань зі стилями</H2>
+    <P>
+        Спробуйте навести курсор на це посилання:
+        <A HREF="https://www.google.com/" TARGET="_BLANK">Google</A> —
+        воно змінить колір та отримає підкреслення.
+    </P>
+</DIV>
+
+<P CLASS="footer">
+    Студентка групи <B>304-ТН</B> &nbsp; <I>Ковша Ю. В.</I>
+</P>
+
+</BODY>
+</HTML>

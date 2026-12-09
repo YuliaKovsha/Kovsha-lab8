@@ -1,0 +1,19 @@
+/* Зовнішній файл стилів */
+body {
+    background-color: #F0F8FF;
+    font-family: Arial, sans-serif;
+    color: #003366;
+    margin: 20px;
+}
+
+h1 {
+    color: #8B0000;
+    text-align: center;
+}
+
+p {
+    font-size: 14pt;
+    text-align: justify;
+    text-indent: 2%;
+    line-height: 1.6;
+}
